@@ -1,0 +1,4 @@
+/target
+film.json
+*.film.json
+.DS_Store

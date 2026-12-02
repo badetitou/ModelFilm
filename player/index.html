@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ModelFilm</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header id="hud">
+        <div class="hud-left">
+          <div id="repo">chargement…</div>
+          <div id="commit">
+            <span id="date">—</span>
+            <span id="subject"></span>
+          </div>
+        </div>
+        <div class="hud-right">
+          <div id="meta"></div>
+          <div class="seg" id="views">
+            <button data-view="matrix" class="active">Matrice</button>
+            <button data-view="graph">Graphe</button>
+          </div>
+        </div>
+      </header>
+
+      <main id="stage">
+        <canvas id="scene"></canvas>
+        <div id="tooltip" hidden></div>
+        <div id="legend"></div>
+        <div id="loading">chargement du film…</div>
+      </main>
+
+      <footer id="timeline">
+        <button id="play" title="Lecture / pause (espace)">❚❚</button>
+        <button id="prev" title="Image précédente (←)">⏮</button>
+        <button id="next" title="Image suivante (→)">⏭</button>
+        <div id="track">
+          <div id="ticks"></div>
+          <div id="playhead"></div>
+        </div>
+        <div id="counter">— / —</div>
+        <label class="speed">
+          ×
+          <select id="speed">
+            <option value="0.5">0.5</option>
+            <option value="1" selected>1</option>
+            <option value="2">2</option>
+            <option value="4">4</option>
+            <option value="8">8</option>
+          </select>
+        </label>
+      </footer>
+    </div>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
